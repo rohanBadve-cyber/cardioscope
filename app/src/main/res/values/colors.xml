@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── Backgrounds (original light green/white palette) ──────────────── -->
+    <color name="bg_dark">#F0F7F4</color>
+    <color name="bg_surface">#E8F5EE</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_elevated">#FFFFFF</color>
+
+    <!-- card_bg alias (kept for compat) -->
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- ── Text ──────────────────────────────────────────────────────────── -->
+    <color name="text_primary">#1D3325</color>
+    <color name="text_secondary">#4A7A5E</color>
+    <color name="text_hint">#9ABFAA</color>
+
+    <!-- ── Accent ─────────────────────────────────────────────────────────  -->
+    <color name="accent_primary">#1DB954</color>
+    <color name="accent_secondary">#0FA47F</color>
+    <color name="accent_green">#1DB954</color>
+    <color name="accent_crimson">#E53935</color>
+    <color name="accent_purple">#7B1FA2</color>
+    <color name="accent_gold">#F9A825</color>
+
+    <!-- ── Status ─────────────────────────────────────────────────────────  -->
+    <color name="status_running">#1DB954</color>
+    <color name="status_stopped">#E53935</color>
+
+    <!-- ── Buttons ────────────────────────────────────────────────────────  -->
+    <color name="btn_start">#1DB954</color>
+    <color name="btn_stop">#E53935</color>
+    <color name="btn_text">#FFFFFF</color>
+
+    <!-- ── Presets ───────────────────────────────────────────────────────── -->
+    <color name="preset_cardiac">#E53935</color>
+    <color name="preset_pulmonary">#1E88E5</color>
+    <color name="preset_bell">#F9A825</color>
+    <color name="preset_diaphragm">#1DB954</color>
+    <color name="preset_extended">#7B1FA2</color>
+    <color name="color_amp">#0FA47F</color>
+
+    <!-- ── Borders / chrome ──────────────────────────────────────────────── -->
+    <color name="border_subtle">#D8EDE2</color>
+    <color name="glow_teal">#201DB954</color>
+</resources>

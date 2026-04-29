@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/card_bg_dark"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="14dp"
+    android:layout_marginBottom="10dp"
+    android:elevation="2dp">
+
+    <!-- Pulse dot -->
+    <TextView
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:background="@drawable/pill_teal"
+        android:layout_marginEnd="14dp"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvRecFileName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Heart Recording"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:singleLine="true"
+            android:ellipsize="middle"/>
+
+        <TextView
+            android:id="@+id/tvRecMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Patient · size"
+            android:textSize="11sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnPlayRec"
+        android:layout_width="80dp"
+        android:layout_height="36dp"
+        android:text="▶ Play"
+        android:textSize="11sp"
+        android:textColor="#0D1B2A"
+        android:textStyle="bold"
+        android:background="@drawable/btn_teal"
+        android:layout_marginStart="10dp"/>
+
+    <Button
+        android:id="@+id/btnDeleteRec"
+        android:layout_width="40dp"
+        android:layout_height="36dp"
+        android:text="🗑"
+        android:textSize="14sp"
+        android:backgroundTint="#3DFF4444"
+        android:stateListAnimator="@null"
+        android:layout_marginStart="6dp"/>
+
+</LinearLayout>

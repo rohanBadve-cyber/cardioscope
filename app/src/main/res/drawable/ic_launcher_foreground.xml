@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive icon foreground — 108×108dp canvas.
+  SAFE ZONE: center 72×72dp = coordinates 18..90 on both axes.
+  All strokes kept well inside 20..88 to avoid launcher clipping.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- ── White stethoscope chest-piece (circle bottom-center) ────────── -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,76 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0"/>
+
+    <!-- Inner ring of chest piece -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E8F5EE"
+        android:strokeWidth="2"
+        android:pathData="M54,76 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+
+    <!-- ── Tube: chest-piece up to the Y-split ──────────────────────────  -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M54,66 L54,52"/>
+
+    <!-- ── Y-split horizontal bar ───────────────────────────────────────  -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M32,52 L76,52"/>
+
+    <!-- ── Left tube: from split up and curve to left earbud ────────────  -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M32,52 Q32,34 40,34"/>
+
+    <!-- ── Right tube: from split up and curve to right earbud ─────────  -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M76,52 Q76,34 68,34"/>
+
+    <!-- ── Left earbud ──────────────────────────────────────────────────  -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,34 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+
+    <!-- ── Right earbud ─────────────────────────────────────────────────  -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,34 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+
+    <!-- ── Subtle ECG pulse line across chest piece ─────────────────────  -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1DB954"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,76 L48,76 L50,72 L52,82 L54,68 L56,84 L58,76 L62,76 L64,76"/>
+
+</vector>

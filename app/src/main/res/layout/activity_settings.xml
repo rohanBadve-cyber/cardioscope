@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚙ Server Settings"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/accent_primary"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter your PC's WiFi IP address below.\nThe phone and PC must be on the same WiFi network."
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="12dp"
+            android:lineSpacingExtra="4dp"/>
+
+        <!-- Info card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="#FFE8E0"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            android:layout_marginTop="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="💡 How to find your PC's IP"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#BF360C"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. On PC: press Win+R → type cmd → press Enter\n2. Type: ipconfig\n3. Look for 'IPv4 Address' under Wi-Fi adapter\n   (looks like 192.168.x.x)"
+                    android:textSize="13sp"
+                    android:textColor="#4E342E"
+                    android:layout_marginTop="6dp"
+                    android:lineSpacingExtra="3dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PC IP Address"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="24dp"/>
+
+        <EditText
+            android:id="@+id/etServerHost"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:hint="e.g. 192.168.1.10"
+            android:inputType="numberDecimal|numberSigned"
+            android:textSize="20sp"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint"
+            android:background="@color/card_bg"
+            android:padding="12dp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"/>
+
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:text="✓ Save &amp; Connect"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/accent_primary"/>
+
+        <Button
+            android:id="@+id/btnResetDefault"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:text="Reset to Default (192.168.1.10)"
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/card_bg"/>
+
+        <!-- Status box -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/card_bg"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            android:layout_marginTop="20dp">
+            <TextView
+                android:id="@+id/tvSettingsStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Current server URLs will appear here"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:padding="16dp"
+                android:fontFamily="monospace"
+                android:lineSpacingExtra="4dp"/>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚠ Make sure both servers are running:\ndouble-click start-servers.bat on your PC"
+            android:textSize="13sp"
+            android:textColor="#E65100"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:lineSpacingExtra="3dp"/>
+
+    </LinearLayout>
+</ScrollView>
+
+

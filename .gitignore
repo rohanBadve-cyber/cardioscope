@@ -1,0 +1,57 @@
+# Android build outputs
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.dex
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# NDK/CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.so
+*.a
+
+# Key/signing files — NEVER commit these
+*.jks
+*.keystore
+keystore.properties
+
+# Node.js
+livekit-token-server/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pth
+venv/
+.env
+
+# Logs & temp
+*.log
+build_err.log
+build_info.log
+build_output.log
+build_result*.txt
+build_log.txt
+
+# Recordings — don't push patient data
+recordings/
+rohan_recording/
+HeartRecordings/
+*.wav
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Digital Stethoscope</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="status_running">● RUNNING</string>
+    <string name="status_stopped">■ STOPPED</string>
+    <string name="permission_denied">Microphone permission required</string>
+    <string name="stream_error">Failed to open audio streams</string>
+    <string name="filter_settings">Filter Settings</string>
+    <string name="subtitle">Real-time Low-Pass Filter</string>
+</resources>
